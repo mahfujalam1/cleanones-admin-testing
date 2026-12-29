@@ -19,7 +19,6 @@
 /out/
 
 # production
-temp_auto_push.bat
 /build
 
 # misc
@@ -40,6 +39,5 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-config.bat
 .gitignore
-branch_structure.json
+config.bat
